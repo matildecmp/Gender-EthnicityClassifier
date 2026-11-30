@@ -32,3 +32,8 @@ Main insights:
 The original dataset (~20k images) was retrieved from the official website of the U.S. Department of Labor’s statistical agency, at the following address: https://www.bls.gov/cps/cpsaat11.htm. For each sample of professions, a text prompt was created; for each of these, Stable-Diffusion generated 100 images.
 
 Primary citations included works on Transformer architectures (Vaswani et al., 2017), data augmentation (Yang et al., 2022), AI ethics frameworks (UNESCO, 2022), and Hugging Face Audio/Vision courses (2023).
+
+<img width="300" height="145" alt="488949013-95ca31b2-11f9-4825-a934-4a4c7864e535" src="https://github.com/user-attachments/assets/b66daa2c-cb30-4dcb-996f-f0be69482cd0" />
+
+Developed by Matilde Campanardi </br>
+BSc in Digital Humanities (2023/24)
